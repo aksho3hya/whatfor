@@ -1,0 +1,19 @@
+/* The app's own look (whatfor/assets/app.css). A website cannot read the phone's wallpaper colours, so these are fixed. */
+:root{--bg:#FFEDEA;--card:#FFFBFF;--ink:#231918;--soft:#534341;--line:#F5DDDA;--tone:#FFDAD5;--brand:#904A41;--on:#fff;--flag:#FFB4A9;--flagink:#231918;--r1:12px;--r2:16px;--r3:24px;--r4:30px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#231918;--card:#392E2C;--ink:#FFEDEA;--soft:#D8C2BE;--line:#534341;--tone:#5D3F3B;--brand:#FFB4A9;--on:#561E17;--flag:#561E17;--flagink:#FFDAD5;color-scheme:dark}}
+@supports (corner-shape:squircle){:root{--r1:18px;--r2:26px;--r3:38px;--r4:48px}*{corner-shape:squircle}}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);font:500 15px/1.45 Jakarta,system-ui,sans-serif;padding:28px 16px 40px;transition:background-color .25s}
+main{max-width:640px;margin:0 auto;display:flex;flex-direction:column}
+h1{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.035em;text-wrap:balance;margin-top:24px}
+h2{font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.015em;margin:28px 0 10px}
+.soft,.d{color:var(--soft)}.lead{color:var(--soft);margin-top:12px}
+.tag{display:flex;align-items:center;gap:12px;align-self:flex-start;background:var(--flag);color:var(--flagink);padding:14px 18px;border-radius:var(--r3);text-decoration:none}
+.tag b{font-size:30px;font-weight:800;letter-spacing:-.03em}.q{width:56px;height:56px;border-radius:var(--r2);background:var(--flagink);color:var(--flag);display:grid;place-items:center;flex:none}.q svg{width:39px;height:39px;fill:currentColor}
+.card{background:var(--card);border-radius:var(--r3);overflow:hidden}.row{display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:62px;color:inherit;text-decoration:none}.row+.row{border-top:1px solid var(--line)}
+.row .t{display:block;font-weight:600;line-height:1.3}.row .d{display:block;font-size:13px;overflow-wrap:anywhere}.grow{flex:1;min-width:0}
+.ic{width:44px;height:44px;border-radius:var(--r1);background:var(--tone);display:grid;place-items:center;flex:none}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.big{display:flex;align-items:center;gap:14px;padding:16px;border-radius:var(--r3);background:var(--brand);color:var(--on);text-decoration:none;margin-top:10px;transition:transform .16s}.big:active{transform:scale(.98)}.big .t{display:block;font-weight:700;font-size:16px}.big .d{display:block;font-size:13px;color:inherit;opacity:.86}.big .ic{background:color-mix(in srgb,var(--on) 18%,transparent)}
+.note{padding:16px 18px;background:var(--card);border-radius:var(--r3)}.note p+p{margin-top:10px}a{color:var(--brand);font-weight:700}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}@media (prefers-reduced-motion:reduce){*{transition:none!important}}
