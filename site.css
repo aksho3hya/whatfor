@@ -9,7 +9,7 @@ h1{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.035em;text-w
 h2{font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.015em;margin:28px 0 10px}
 .soft,.d{color:var(--soft)}.lead{color:var(--soft);margin-top:12px}
 .tag{display:flex;align-items:center;gap:12px;align-self:flex-start;background:var(--flag);color:var(--flagink);padding:14px 18px;border-radius:var(--r3);text-decoration:none}
-.tag b{font-size:30px;font-weight:800;letter-spacing:-.03em}.q{width:56px;height:56px;border-radius:var(--r2);background:var(--flagink);color:var(--flag);display:grid;place-items:center;flex:none}.q svg{width:39px;height:39px;fill:currentColor}
+.tag b{font-size:30px;font-weight:800;letter-spacing:-.03em}.q{width:56px;height:56px;border-radius:var(--r2);background:var(--flagink);color:var(--flag);display:grid;place-items:center;flex:none}.q svg{width:39px;height:39px;fill:currentColor;transform:translateY(5.5%)}
 .card{background:var(--card);border-radius:var(--r3);overflow:hidden}.row{display:flex;align-items:center;gap:14px;padding:14px 16px;min-height:62px;color:inherit;text-decoration:none}.row+.row{border-top:1px solid var(--line)}
 .row .t{display:block;font-weight:600;line-height:1.3}.row .d{display:block;font-size:13px;overflow-wrap:anywhere}.grow{flex:1;min-width:0}
 .ic{width:44px;height:44px;border-radius:var(--r1);background:var(--tone);display:grid;place-items:center;flex:none}
